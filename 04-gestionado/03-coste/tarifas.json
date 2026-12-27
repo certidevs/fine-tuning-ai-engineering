@@ -1,0 +1,24 @@
+{
+  "consultado": "2026-12-24",
+  "unidad": "USD; entrada, salida y entrenar, por millón de tokens",
+  "gpt-6-luna": {
+    "entrada": 0.1, "salida": 0.5, "entrenar": 0, "minimo": 0,
+    "almacen_mes": 0, "hora": 0,
+    "fuente": "https://developers.openai.com/api/docs/pricing"
+  },
+  "nova-micro": {
+    "entrada": 0.035, "salida": 0.14, "entrenar": 1.0, "minimo": 0,
+    "almacen_mes": 1.95, "hora": 0,
+    "fuente": "https://aws.amazon.com/bedrock/pricing/"
+  },
+  "flash-lite": {
+    "entrada": 0.25, "salida": 1.5, "entrenar": 3.0, "minimo": 0,
+    "almacen_mes": 0, "hora": 0,
+    "fuente": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+  },
+  "qwen-4b": {
+    "entrada": 0, "salida": 0, "entrenar": 0.34, "minimo": 4,
+    "almacen_mes": 0, "hora": 5.49,
+    "fuente": "https://www.together.ai/pricing"
+  }
+}

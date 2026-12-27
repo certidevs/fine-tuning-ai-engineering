@@ -1,0 +1,5 @@
+{
+  "version": "ajuste-v2",
+  "adaptador": "salida/ajuste-v2",
+  "anterior": "../../03-lora/04-primer-ajuste/salida/ajuste-v1"
+}

@@ -1,0 +1,100 @@
+name: comprobar
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Instalar uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Instalar las bibliotecas
+        run: uv sync --locked --group comprobacion
+
+      - name: Descargar los datos de Brújula
+        run: uv run python datos/descargar.py
+
+      - name: Preparar el conjunto de entrenamiento
+        # Del que viven los módulos 03 a 06. No descarga nada ni llama a nadie.
+        run: uv run python 02-datos/04-preparar-conjunto/preparar.py
+
+      - name: Ejecutar las pruebas
+        # Las pruebas usan respuestas escritas a mano y nunca llaman a la API.
+        run: uv run pytest -q
+
+      - name: Ejecutar los scripts de las lecciones
+        # Solo los que no descargan modelos ni llaman a la API. Los pesados se
+        # comprueban de que compilan en las pruebas; los de API se ejecutan en
+        # las pruebas con un cliente falso.
+        run: |
+          uv run python 01-fundamentos/01-introduccion/datos.py
+          uv run python 01-fundamentos/02-prompt-rag-o-ajuste/etiquetas.py
+          uv run python 01-fundamentos/03-tipos-de-ajuste/formatos.py
+          uv run python 01-fundamentos/03-tipos-de-ajuste/puntuar.py
+          uv run python 01-fundamentos/03-tipos-de-ajuste/puntuar.py casos
+          uv run python 01-fundamentos/03-tipos-de-ajuste/trampa.py
+          uv run python 01-fundamentos/04-caso-de-decision/decidir.py casos
+          uv run python 01-fundamentos/04-caso-de-decision/decidir.py sensibilidad
+          uv run python 01-fundamentos/04-caso-de-decision/decidir.py umbral
+          uv run python 02-datos/04-preparar-conjunto/preparar.py
+          uv run python 02-datos/04-preparar-conjunto/preparar.py --resumen
+          uv run python 02-datos/04-preparar-conjunto/comprobar.py
+          uv run python 02-datos/04-preparar-conjunto/demostrar_errores.py
+          uv run python 04-gestionado/02-lanzar-trabajo/convertir.py
+          uv run python 04-gestionado/02-lanzar-trabajo/comprobar_sdk.py
+          uv run python 04-gestionado/02-lanzar-trabajo/revisar.py 04-gestionado/02-lanzar-trabajo/entrenamiento_servicio.jsonl
+          uv run python 04-gestionado/02-lanzar-trabajo/romper.py
+          uv run python 05-evaluacion/03-comparar/comparar.py tabla
+          uv run python 05-evaluacion/03-comparar/comparar.py errores
+          uv run python 05-evaluacion/03-comparar/comparar.py prompt
+          uv run python 05-evaluacion/04-informe-de-evaluacion/evaluar.py
+          uv run python 05-evaluacion/04-informe-de-evaluacion/evaluar.py huellas
+          uv run python 05-evaluacion/04-informe-de-evaluacion/evaluar.py --mutar 37
+          uv run python 06-despliegue/02-cuantizacion/redondear.py
+          uv run python 06-despliegue/06-lista-de-comprobacion/contrato.py
+
+      - name: Comprobar que el revisor rechaza un fichero roto
+        # revisar.py sale con 1 a propósito cuando alguna línea no cumple.
+        run: |
+          if uv run python 04-gestionado/02-lanzar-trabajo/revisar.py 04-gestionado/02-lanzar-trabajo/roto.jsonl; then
+            echo "El revisor habría aceptado un fichero roto"
+            exit 1
+          fi
+          echo "El revisor rechazó el fichero roto, como toca"
+
+      - name: Ejecutar las lecciones contra el servicio de ajuste de mentira
+        # Ninguna orden sale a internet: todo está escrito a mano en servidor_falso.py.
+        run: |
+          uv run python 04-gestionado/02-lanzar-trabajo/servidor_falso.py &
+          servicio=$!
+          for intento in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:8799/v1/fine-tunes > /dev/null; then break; fi
+            sleep 2
+          done
+          uv run python 04-gestionado/02-lanzar-trabajo/seguir.py ft-bien
+          uv run python 04-gestionado/02-lanzar-trabajo/seguir.py ft-memoriza
+          uv run python 04-gestionado/02-lanzar-trabajo/seguir.py ft-cola 3
+          uv run python 04-gestionado/02-lanzar-trabajo/seguir.py ft-falla
+          uv run python 04-gestionado/02-lanzar-trabajo/lanzar.py
+          uv run python 04-gestionado/02-lanzar-trabajo/lanzar.py
+          kill $servicio
+
+      - name: Ejecutar las soluciones de las prácticas
+        # Las prácticas, que se rellenan a mano, solo se comprueban de que
+        # compilan (en las pruebas); lo que se ejecuta es su solución.
+        run: |
+          while IFS= read -r solucion; do
+            echo "::group::$solucion"
+            uv run python "$solucion"
+            echo "::endgroup::"
+          done < <(find . -path '*/practicas/soluciones/*.py' -not -path './.venv/*' | sort)
+
+      - name: Ejecutar los cuadernos que no llaman a la API
+        run: |
+          uv run jupyter nbconvert --to notebook --execute --stdout 02-datos/02-obtener-datos/obtener.ipynb > /dev/null

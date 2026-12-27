@@ -1,0 +1,196 @@
+{
+  "resultados": {
+    "base": {
+      "aciertos": 6,
+      "segundos": 18.13067908299854,
+      "predicciones": [
+        "producto",
+        "cobro",
+        "devolucion",
+        "devolucion",
+        "cobro",
+        "producto",
+        "producto",
+        "devolucion",
+        "devolucion",
+        "cobro"
+      ]
+    },
+    "con_ejemplos": {
+      "aciertos": 7,
+      "segundos": 78.75740487500298,
+      "predicciones": [
+        "producto",
+        "cobro",
+        "cobro",
+        "devolucion",
+        "cobro",
+        "producto",
+        "cobro",
+        "garantia",
+        "devolucion",
+        "cobro"
+      ]
+    },
+    "ajustado": {
+      "aciertos": 10,
+      "segundos": 47.992567500001314,
+      "predicciones": [
+        "producto",
+        "envio",
+        "garantia",
+        "devolucion",
+        "cobro",
+        "producto",
+        "envio",
+        "garantia",
+        "devolucion",
+        "cobro"
+      ]
+    },
+    "gpt-6-luna": {
+      "aciertos": 9,
+      "segundos": 10.707168875000207,
+      "predicciones": [
+        "producto",
+        "envio",
+        "garantia",
+        "devolucion",
+        "cobro",
+        "producto",
+        "devolucion",
+        "garantia",
+        "devolucion",
+        "cobro"
+      ],
+      "tokens_entrada": 1202,
+      "tokens_salida": 63,
+      "coste_centimos": 0.01517
+    }
+  },
+  "fallos": {
+    "base": [
+      {
+        "id": "prueba-032",
+        "real": "envio",
+        "predicha": "cobro"
+      },
+      {
+        "id": "prueba-033",
+        "real": "garantia",
+        "predicha": "devolucion"
+      },
+      {
+        "id": "prueba-037",
+        "real": "envio",
+        "predicha": "producto"
+      },
+      {
+        "id": "prueba-038",
+        "real": "garantia",
+        "predicha": "devolucion"
+      }
+    ],
+    "con_ejemplos": [
+      {
+        "id": "prueba-032",
+        "real": "envio",
+        "predicha": "cobro"
+      },
+      {
+        "id": "prueba-033",
+        "real": "garantia",
+        "predicha": "cobro"
+      },
+      {
+        "id": "prueba-037",
+        "real": "envio",
+        "predicha": "cobro"
+      }
+    ],
+    "ajustado": [],
+    "gpt-6-luna": [
+      {
+        "id": "prueba-037",
+        "real": "envio",
+        "predicha": "devolucion"
+      }
+    ]
+  },
+  "huella": {
+    "modelo": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "adaptador_sha256": "b8942b18f3448ffd2a9fbbc4266218665e499b83387afbb35d337cda7f072e54",
+    "rango_lora": 8,
+    "entrenamiento_sha256": "391620c4a209fdbe3a94c162dfc26bd88c24ef63c6359a86c2021654391516e5",
+    "prueba_sha256": "cf0de835074d41175981d096224f41c2483ab608f99469ad712a728df7c30cbb",
+    "codigo_sha256": "889db15f95a559c4eea6c29babfd512c203abfb67763a069d9bc75418bd8152e",
+    "ids_ejemplos": [
+      "original-005",
+      "original-001",
+      "original-002",
+      "original-003",
+      "original-004"
+    ],
+    "ids_prueba": [
+      "prueba-031",
+      "prueba-032",
+      "prueba-033",
+      "prueba-034",
+      "prueba-035",
+      "prueba-036",
+      "prueba-037",
+      "prueba-038",
+      "prueba-039",
+      "prueba-040"
+    ],
+    "memoria_mib": {
+      "base": 2870.2,
+      "con_ejemplos": 2870.2,
+      "ajustado": 2890.8,
+      "gpt-6-luna": null
+    }
+  },
+  "casos": [
+    {
+      "id": "prueba-031",
+      "real": "producto"
+    },
+    {
+      "id": "prueba-032",
+      "real": "envio"
+    },
+    {
+      "id": "prueba-033",
+      "real": "garantia"
+    },
+    {
+      "id": "prueba-034",
+      "real": "devolucion"
+    },
+    {
+      "id": "prueba-035",
+      "real": "cobro"
+    },
+    {
+      "id": "prueba-036",
+      "real": "producto"
+    },
+    {
+      "id": "prueba-037",
+      "real": "envio"
+    },
+    {
+      "id": "prueba-038",
+      "real": "garantia"
+    },
+    {
+      "id": "prueba-039",
+      "real": "devolucion"
+    },
+    {
+      "id": "prueba-040",
+      "real": "cobro"
+    }
+  ]
+}

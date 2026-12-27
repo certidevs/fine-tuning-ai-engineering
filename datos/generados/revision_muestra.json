@@ -1,0 +1,24 @@
+{
+  "fecha": "2026-12-22",
+  "tamano": 20,
+  "por_categoria": {
+    "devolucion": 4,
+    "envio": 4,
+    "garantia": 4,
+    "producto": 4,
+    "cobro": 4
+  },
+  "criterio": "el mensaje se entiende, suena plausible y coincide con la categoría indicada",
+  "dudosos": 0,
+  "revision_humana": false,
+  "estado": "pendiente",
+  "candidatos_leidos": [
+    "sint-0001", "sint-0021", "sint-0041", "sint-0061",
+    "sint-0081", "sint-0101", "sint-0121", "sint-0141",
+    "sint-0161", "sint-0181", "sint-0201", "sint-0221",
+    "sint-0241", "sint-0261", "sint-0281", "sint-0301",
+    "sint-0321", "sint-0341", "sint-0361", "sint-0381"
+  ],
+  "retirada_por_similitud": 40,
+  "seleccionados": 360
+}

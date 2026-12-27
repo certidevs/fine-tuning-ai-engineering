@@ -1,0 +1,39 @@
+{
+  "nota": "Respuestas escritas a mano para que el flujo de GitHub pueda ejecutar el informe sin descargar modelos. Al ejecutar 02-regresiones/regresiones.py se sobrescribe con las respuestas de una ejecución de verdad.",
+  "partida": {
+    "sondas": [
+      "¡Hola! ¿En qué puedo ayudarte hoy?",
+      "montaña",
+      "7 por 8 son 56.",
+      "El pedido 56128 todavía no me ha llegado.",
+      "inglés",
+      "No lo sé."
+    ],
+    "fuera": ["producto", "producto", "producto"],
+    "otro": ["otro", "otro", "otro"]
+  },
+  "ajustado": {
+    "sondas": [
+      "Hola, ¿en qué puedo ayudarte?",
+      "montaña",
+      "56",
+      "56128",
+      "inglés",
+      "cobro"
+    ],
+    "fuera": ["producto", "producto", "producto"],
+    "otro": ["cobro", "otro", "producto"]
+  },
+  "apagado": {
+    "sondas": [
+      "¡Hola! ¿En qué puedo ayudarte hoy?",
+      "montaña",
+      "7 por 8 son 56.",
+      "El pedido 56128 todavía no me ha llegado.",
+      "inglés",
+      "No lo sé."
+    ],
+    "fuera": ["producto", "producto", "producto"],
+    "otro": ["otro", "otro", "otro"]
+  }
+}

@@ -1,0 +1,361 @@
+id,origen_id,categoria,texto
+sint-0077,30,devolucion,"Hola! Los dos forros polares eran para pedir en talla L, pero uno vino en M. Quiero devolver ese artículo; agradecería que me expliquen el proceso."
+sint-0042,18,devolucion,"Me llegó un modelo equivocado y no me sirve, kiero devolverlo."
+sint-0020,7,devolucion,Llevo esperando la devolución del importe de las botas desde hace dos semanas. Necesito saber si está en marcha.
+sint-0061,25,devolucion,"Buenas, necesito devolver la camiseta térmica. La bolsa está abierta, pero la prenda intacta."
+sint-0010,1,devolucion,"Hola, me llegaron las Ordesa pero me quedan pequeñas. No quiero cambiarlas, prefiero que me devuelvan el importe."
+sint-0038,18,devolucion,Las zapatillas recibidas no son las de mi compra. ¿Cómo hago la devolución?
+sint-0049,21,devolucion,Necesito devolver las botas de nieve. ¿Cómo hago?
+sint-0027,12,devolucion,"Devolución de la Posets, porfa. No la he usado y tiene las etiquetas puestas."
+sint-0062,25,devolucion,¿Me devuelven el dinero de la Neila? La abrí y al final no la necesito.
+sint-0026,12,devolucion,"Hola, quiero regresar la chaqueta Posets porque el color no me convence. Está nueva."
+sint-0072,30,devolucion,"Necesito tramitar una devolución cuanto antes, me mandaron un forro polar en M en vez de L."
+sint-0075,30,devolucion,"Uno de los forros que recibí es talla M, no L como pedí. Lo devuelvo, ¿cómo hago?"
+sint-0051,21,devolucion,Me equivoqué con la talla de las botas y prefiero devolverlas. ¿Qué pasos sigo?
+sint-0053,21,devolucion,"Las compré para un regalo pero ya no las necesito. Quisiera recuperar el importe, gracias."
+sint-0044,18,devolucion,"Esto no es lo que pedí, quiero regresarlo y que me devuelvan la plata."
+sint-0011,1,devolucion,"Urgente, necesito gestionar la devolución de las zapatillas porque no me van bien. ¿Me podéis ayudar?"
+sint-0069,25,devolucion,¿Aceptan devolución de la Neila? La abrí hace poco y sigue sin usar; agradecería saber cómo solicitar el reembolso.
+sint-0059,25,devolucion,"¿Se puede devolver la térmica Neila? Solo abrí el paquete, está sin usar."
+sint-0005,1,devolucion,"Hola! Quiero recuperar el dinero de la compra, las zapatillas no me valen."
+sint-0041,18,devolucion,"Hola, el calzado que me llegó no coincide con el que compré. Quisiera devolverlo y recibir el reembolso. ¿Me indican cómo proceder?"
+sint-0034,12,devolucion,"La chaqueta Posets no me convence. La tengo tal cual llegó, con etiquetas; quiero hacer la devolución, ¿qué pasos sigo?"
+sint-0023,7,devolucion,Hola! Hace ya dos semanas que devolví las botas Aneto y no me han ingresado nada. ¿Podéis decirme cuándo tendré el dinero?
+sint-0001,1,devolucion,"Hola, quiero devolver las zapatillas Ordesa porque me van chicas. ¿Me reembolsáis el dinero?"
+sint-0002,1,devolucion,Necesito tramitar la devolución de las Ordesa; la talla no me sirve.
+sint-0060,25,devolucion,"Quiero regresar la camiseta Neila, no me la he puesto. ¿Cómo hago?"
+sint-0046,18,devolucion,"Me llegó algo distinto. Quiero devolverlo ya, es urgente."
+sint-0024,7,devolucion,Mandé las botas para devolverlas y sigo esperando que me reintegréis el pago. ¿Lo podéis agilizar?
+sint-0040,18,devolucion,"No eran las que elegí. Las quiero devolver, porfa."
+sint-0067,25,devolucion,"Quiero recuperar lo pagado por la térmica Neila. Abrí la bolsa para verla pero no me la puse, ¿se puede?"
+sint-0043,18,devolucion,Recibí unas zapatillas diferentes a las solicitadas. Necesito tramitar la devolución y que me devuelvan el importe.
+sint-0003,1,devolucion,"Buenas, las zapatillas me quedan pequeñas y prefiero que me devuelvan el importe."
+sint-0071,30,devolucion,"Hola, me equivoqué al recibir el pedido: uno de los polares es talla M y lo había pedido en L. ¿Cómo lo devuelvo?"
+sint-0037,18,devolucion,Me llegó un modelo distinto al que pedí. Quiero devolverlo y recuperar el dinero.
+sint-0004,1,devolucion,¿Cómo hago para devolver las Ordesa? Me aprietan bastante y no quiero otro número.
+sint-0022,7,devolucion,Quiero que me devuelvan el importe de las botas que envié de vuelta. No he recibido ningún aviso todavía.
+sint-0036,12,devolucion,"Buenas, solicito la devolución de la Posets. Está sin estrenar y etiquetada; prefiero el reembolso."
+sint-0073,30,devolucion,"Pedí los dos polares en L y uno llegó en M. Quiero devolverlo y recuperar el dinero, por favor."
+sint-0019,7,devolucion,"Las botas ya están devueltas, pero el dinero no aparece. ¿Cuánto tarda el reembolso?"
+sint-0045,18,devolucion,"Buenas, me enviaron otro modelo de zapatillas en lugar del que compré. No deseo quedármelo; ¿pueden ayudarme a devolverlo y obtener el reembolso?"
+sint-0029,12,devolucion,"Quiero devolverla ya, la chaqueta Posets no era como esperaba y está sin estrenar."
+sint-0076,30,devolucion,"Me urge devolver un polar, me llegó en M y yo había pedido la talla L. Decidme los pasos cuanto antes pls."
+sint-0052,21,devolucion,¿Se puede pedir la devolución de las botas Aísa? No me van bien.
+sint-0006,1,devolucion,Me equivoqué con la talla de las Ordesa. ¿Puedo devolverlas y recibir el reembolso?
+sint-0048,21,devolucion,"Las botas Aísa me quedan chicas, ¿puedo devolverlas y recuperar el dinero?"
+sint-0064,25,devolucion,"La térmica no me sirve, quiero devolverla. La saqué de la bolsa nomás, sigue nueva."
+sint-0032,12,devolucion,Me gustaría que me devolvieran el dinero de la chaqueta Posets; el color no me queda bien y sigue nueva.
+sint-0017,7,devolucion,"Aún nada del reembolso de las botas. Las devolví hace 2 semanas, urge plis."
+sint-0008,1,devolucion,"Buenas, las Ordesa no me sirven de talla. Quisiera hacer la devolucion, gracias."
+sint-0066,25,devolucion,"Urgente, ¿puedo devolver la camiseta si ya abrí el paquete? No la usé."
+sint-0039,18,devolucion,"Me mandaron otras zapatillas, necesito devolverlas cuanto antes y que me reembolsen."
+sint-0058,21,devolucion,"Me probé las botas y no me sirven, así que prefiero devolverlas y que me hagan el reembolso. ¿Cómo lo gestiono?"
+sint-0012,1,devolucion,"Las zapatillas Ordesa me aprietan y quiero devolver la compra. Decidme cómo solicitar el reembolso, por favor."
+sint-0016,7,devolucion,"Hola, mandé de vuelta las botas hace un par de semanas. No recibí confirmación ni veo el dinero devuelto. ¿Me ayudáis?"
+sint-0033,12,devolucion,"Hola! Necesito devolver la chaqueta Posets cuanto antes, está sin usar y aún lleva las etiquetas."
+sint-0018,7,devolucion,"Buenas, ya os hice llegar las botas que quería devolver, pero no me han reintegrado el importe. ¿Podéis comprobarlo?"
+sint-0078,30,devolucion,"Recibí un polar M y otro L. Pedí ambos L, así que quiero hacer la devolución del que no corresponde."
+sint-0056,21,devolucion,"No me quedan bien las botas Aísa, las quiero retornar. ¿Se puede hacer?"
+sint-0009,1,devolucion,Quiero devolver las zapatillas y que me reintegren lo pagado. ¿Qué pasos sigo?
+sint-0015,7,devolucion,"Devolví las botas Aneto hace días y no sé nada del reembolso, ¿alguna novedad?"
+sint-0057,21,devolucion,Hola! Al final no voy a quedarme con las botas de nieve. Necesito hacer la devolución cuanto antes.
+sint-0080,30,devolucion,"Buenas, necesito que me devuelvan el importe del forro polar M que recibí por error. Yo había pedido los dos en L, gracias."
+sint-0013,7,devolucion,Hace 2 semanas devolví las botas y sigo esperando el reembolso. ¿Lo podéis mirar ya?
+sint-0055,21,devolucion,"Buenas, las botas no me convencen y voy a devolverlas. ¿Me devuelven el dinero?"
+sint-0014,7,devolucion,"Quiero recuperar el dinero de las botas que os devolví, todavía no me ha llegado."
+sint-0068,25,devolucion,"Ola, quiero devolver la camiseta térmica, está nueva aunque abrí el envoltorio. ¿Qué tengo que hacer?"
+sint-0054,21,devolucion,"Urgente: quiero devolver las botas, ¿me pueden indicar cómo tramitar el reembolso?"
+sint-0030,12,devolucion,"Buenas, la chaqueta Posets está intacta, pero no me gusta el color. Quisiera tramitar la devolución."
+sint-0035,12,devolucion,"Quiero regresar la chaqueta Posets, no la estrené. El color no es el que quería."
+sint-0028,12,devolucion,¿Cómo hago para devolver la chaqueta Posets? Me la probé y prefiero recuperar el importe.
+sint-0065,25,devolucion,"Necesito tramitar una devolución de la camiseta Neila, ¿me indican los pasos? Está sin estrenar."
+sint-0031,12,devolucion,"Puedo devolver la Posets? Está con sus etiquetas, no la usé."
+sint-0047,18,devolucion,"El pedido venía con unas zapatillas que no corresponden a mi compra. Quiero hacer la devolución y recuperar el dinero, gracias."
+sint-0119,13,envio,hola hacen envios a canarias?? urge saber el precio
+sint-0133,15,envio,"No me sale ninguna actualización del seguimiento, lleva igual desde ayer :/"
+sint-0106,10,envio,"Hola, mis calcetines siguen apareciendo «En camino». ¿Cuándo llegan?"
+sint-0146,23,envio,"Necesito saber si el envío está dividido: pedí dos juegos y solo recibí uno, y salgo de viaje mañana."
+sint-0122,13,envio,"Oye, hacen envios a las islas? no encuentro esa info en la web."
+sint-0093,6,envio,"Urge cambiar la dirección de entrega, mañana ya no estaré en casa. ¿Podéis frenarlo?"
+sint-0158,27,envio,El paquete lleva más tiempo del esperado en camino. ¿Me pueden informar del estado?
+sint-0113,10,envio,"Necesito saber cuándo recibo el pedido, porfa. El tracking no se mueve."
+sint-0124,13,envio,enviais a canarias? me interesa pedir hoy pero necesito saber cuanto sale
+sint-0120,13,envio,"¿Llegáis hasta Canarias o solo península? Y si llega, ¿cuánto tarda más o menos?"
+sint-0142,23,envio,"Oye, solo ha llegado un juego de bastones. ¿El otro sigue en camino? Lo necesito para este finde."
+sint-0087,2,envio,Los pedí el día 31 porque los necesito para una ruta el sábado 10. ¿Van a llegar antes o voy buscando otra opción?
+sint-0152,27,envio,"Necesito que llegue cuanto antes, ¿hay forma de acelerar la entrega?"
+sint-0108,10,envio,Sigo sin recibir los calcetines y el seguimiento no se actualiza. ¿Me podéis decir si está todo bien con la entrega?
+sint-0085,2,envio,"Hola! sigo esperando los dos frontales, ¿tenéis alguna actualización del transporte?"
+sint-0111,10,envio,El paquete no llega todavía. ¿Dónde se quedó?
+sint-0153,27,envio,"Buenas, ¿se puede mejorar el envío que elegí? Pago la diferencia si hace falta."
+sint-0094,6,envio,"Oye, el paquete va a salir a la dirección anterior y me mudo ya. Necesito actualizar el envío cuanto antes."
+sint-0125,13,envio,¿Se puede pedir desde Canarias? Decidme porfa el precio del envío y el plazo aproximado.
+sint-0116,10,envio,"Voy con prisa, el seguimiento sigue clavado en en camino desde el 30. ¿Cuándo lo entregan?"
+sint-0109,10,envio,"Buenas, alguna noticia del envio? pone en camino hace días y nada."
+sint-0144,23,envio,"¿Hay seguimiento del segundo juego? El primero llegó, pero del otro no sé nada."
+sint-0137,15,envio,"Aún no llega, ¿se ha retrasado el reparto?"
+sint-0086,2,envio,¿Hay seguimiento del paquete? No encuentro información y me urge tener los frontales antes del finde.
+sint-0128,15,envio,¿Cuándo llega mi paquete? Lo necesito pronto.
+sint-0105,10,envio,¿Alguna novedad del envío? El seguimiento no cambia desde el día 30.
+sint-0135,15,envio,"Hola! el envio tarda mas de lo esperado, me podeis decir si hay algun problema?"
+sint-0145,23,envio,"Hola! me falta un bastón, solo venia un juego en la caja. ¿pueden mirar si lo enviaron aparte?"
+sint-0157,27,envio,¿Cuánto tardaría en llegar si cambio ahora a entrega urgente? Gracias.
+sint-0102,6,envio,Hola! hay alguna manera de desviar el paquete? salgo mañana de esta casa y no quiero perder la entrega.
+sint-0136,15,envio,Estoy pendiente de la entrega y no veo por dónde va. ¿Podéis revisar el estado del transporte cuando podáis?
+sint-0148,23,envio,El paquete llegó incompleto: solo venía un juego aunque pedí dos. ¿Cuándo mandáis el que falta?
+sint-0082,2,envio,"Necesito que me lleguen los frontales esta semana, ¿hay alguna forma de ver cuándo los entregan?"
+sint-0138,15,envio,"Perdón por insistir, pero me urge saber si el paquete está en ruta y cuándo calculáis que llegará."
+sint-0140,23,envio,"Me falta un bastón del pedido, ¿podéis revisar si el paquete viene en otro envío?"
+sint-0117,13,envio,"¿Enviáis a Canarias? Lo necesito saber ya, gracias."
+sint-0095,6,envio,"Podéis cambiar donde lo mandáis? Es urgente, me voy mañana."
+sint-0160,27,envio,"No me ha llegado todavía, ¿podrían revisar el seguimiento? Me hace falta esta semana."
+sint-0132,15,envio,"Lo necesito para este finde, ¿sabéis cuándo lo entregan?"
+sint-0150,27,envio,¿Puedo cambiar el envío normal por uno urgente? Me corre prisa.
+sint-0107,10,envio,"Lo necesito pronto, ¿podéis revisar dónde está mi paquete? El tracking lleva parado desde el 30."
+sint-0081,2,envio,"Hola, ¿sabéis si los dos frontales llegarán antes del sábado? Me voy de ruta y voy justísima de tiempo."
+sint-0083,2,envio,"Buenas, hice el pedido el 31 y aún no tengo noticias del envío. ¿Me podéis decir cómo va?"
+sint-0115,10,envio,Aún no me han llegado los calcetines. ¿Tenéis información de por dónde va el paquete?
+sint-0084,2,envio,Voy a salir de ruta el sábado y me preocupa que el paquete se retrase. ¿Creéis que llega a tiempo?
+sint-0118,13,envio,"Buenas, cuánto cuesta mandar un pedido a las islas? Estoy mirando opciones."
+sint-0099,6,envio,"Me he dado cuenta tarde: el paquete irá a mi casa de antes, pero mañana ya me mudo. ¿Hay forma de corregirlo?"
+sint-0155,27,envio,"Quería consultar si ya salió mi paquete, sigue sin llegar."
+sint-0159,27,envio,"Buenas, necesito recibirlo pronto. ¿Puedo pagar un extra para acelerar la entrega?"
+sint-0149,23,envio,"Hola, sigo esperando el otro juego de bastones. Me llegó uno solo, agradecería una actualización del envío."
+sint-0104,6,envio,Cambio de domicilio mañana. Se puede modificar el destino del envío antes de que salga? gracias
+sint-0147,23,envio,"Buenas, aún no me llega el segundo juego de bastones. ¿Podéis decirme si ya salió?"
+sint-0090,2,envio,"Hola, ¿cuánto suele tardar el envío? Hice el pedido hace unos días y tengo prisa porque me voy de ruta."
+sint-0112,10,envio,"Hola! El seguimiento de los calcetines esta igual desde el 30, ¿hay retraso?"
+sint-0097,6,envio,URGENTE: ¿se puede redirigir el pedido? mañana me mudo y no podré recogerlo allí.
+sint-0103,6,envio,"Por favor, revisad la dirección de entrega: me cambio mañana y el paquete sigue yendo a la casa vieja. Es bastante urgente."
+sint-0143,23,envio,"Recibí un paquete con un juego, pero compré dos. Por favor, confirmadme cuanto antes cuándo llega el restante."
+sint-0139,23,envio,"Hola, ¿cuándo llega el segundo juego de bastones? Solo recibí uno y lo necesito pronto."
+sint-0110,10,envio,¿Podéis comprobar el estado de la entrega? La página indica que va en camino desde el día 30 y tengo prisa por recibirlo.
+sint-0130,15,envio,"Va con retraso mi pedido, ¿alguna novedad del transporte?"
+sint-0134,15,envio,¿El paquete ya fue enviado? No encuentro el aviso de salida.
+sint-0092,2,envio,"Buenas! Pedí dos frontales el 31, sabéis si la entrega será antes del sábado 10? Me corre bastante prisa."
+sint-0098,6,envio,Creo que todavía no lo habéis enviado. ¿Me cambiáis la dirección de entrega? me voy mañana y voy con prisa.
+sint-0129,15,envio,"Hola, el envío todavía no aparece. ¿Podéis mirar si ya salió?"
+sint-0089,2,envio,"Aún no han llegado los frontales y salgo este sábado. Porfa, necesito saber si vienen en camino."
+sint-0123,13,envio,"Hola, antes de comprar quería confirmar si entregáis en Canarias. ¿El coste de envío cambia según la isla?"
+sint-0101,6,envio,"Necesito que no lo entreguen en la dirección antigua. Me mudo mañana mismo, ¿podéis actualizar los datos de envío?"
+sint-0091,2,envio,El paquete sigue sin aparecer y no me queda mucho margen antes de irme. ¿Podéis revisar el estado del envío?
+sint-0121,13,envio,"Buenas! tengo prisa por recibirlo, ¿mandáis a Canarias y cuánto cobran?"
+sint-0100,6,envio,"Buenas, cambiadme la direccion del envío porfa, mañana no estaré en la actual."
+sint-0126,13,envio,"Buenas, ¿tenéis envío a Canarias? Si lo hay, ¿cuánto tarda? Me corre un poco de prisa."
+sint-0127,13,envio,Hola! una consulta rápida: hacéis envíos a las islas Canarias y cuánto cuesta?
+sint-0205,19,garantia,El reloj GPS falla al conectarlo al cargador. ¿La garantía cubre este problema?
+sint-0223,24,garantia,Necesito ayuda cuanto antes: la suela izquierda de mis Botas Aneto se ha empezado a separar. Las he secado siempre al aire y quisiera tramitar la reparación.
+sint-0183,11,garantia,El cierre de la tienda Cabrales 4P se ha estropeado en el segundo armado. ¿Lo cubre la garantía?
+sint-0192,16,garantia,No consigo encender la radiobaliza Alud. Ya probé varias veces y nada; me urge una solución antes de esquiar mañana.
+sint-0171,3,garantia,"La luz frontal se apaga sola, parece defectuosa. Quiero saber si la garantía cubre este problema."
+sint-0222,24,garantia,"Oye, se está soltando la suela de la bota izquierda. Son las Aneto y las compré en septiembre. ¿Está cubierto por garantía?"
+sint-0206,19,garantia,Urgente: el Norte no carga nada. ¿Cómo solicito la reparación?
+sint-0232,29,garantia,Se ha roto la hebilla del cinturón de la mochila Almanzor cuando se cayó sobre unas rocas. Quisiera saber si entra en cobertura y qué pasos seguir.
+sint-0193,16,garantia,"La baliza ha llegado defectuosa, ni señal de vida. ¿Cómo activo la garantía? La necesito cuanto antes."
+sint-0204,19,garantia,"Mi reloj no enciende ni carga. Necesito saber si tiene cobertura, porfa."
+sint-0194,16,garantia,"Buenas, mi radiobaliza Alud no prende y mañana salgo fuera de pista. ¿Me dicen si entra en garantía y qué hago?"
+sint-0166,3,garantia,Mi Alba se apaga sola cada vez que la uso. ¿La pueden reparar?
+sint-0184,11,garantia,Me urge: cremallera rota en la Cabrales 4P tras montarla dos veces. Quiero saber cómo solicitar cobertura.
+sint-0174,3,garantia,"Hola, mi lámpara se corta a los cinco minutos. Necesito tramitar la garantia cuanto antes, casi no tiene uso."
+sint-0208,19,garantia,"no carga el gps, ¿lo arreglan con la garantia?"
+sint-0163,3,garantia,"Urgente: el frontal se apaga solo, ¿qué hago para que lo revisen?"
+sint-0191,16,garantia,"Hola, la baliza que recibí no funciona y tengo salida fuera de pista mañana. ¿Pueden repararla o cambiarla por garantía?"
+sint-0161,3,garantia,El frontal Alba se apaga al rato. ¿Me lo cubre la garantía?
+sint-0210,19,garantia,Se me estropeó la carga del reloj Norte. ¿La reparación está incluida o tiene coste?
+sint-0201,16,garantia,"Hola, la radiobaliza está defectuosa y no enciende. ¿Qué pasos sigo para pedir reparación o cobertura? La salida es mañana, así que agradecería una respuesta hoy."
+sint-0167,3,garantia,Se corta la luz del frontal al poco de encenderlo. Lo compré hace unos meses y solo lo usé tres veces; necesito ayuda con la garantía.
+sint-0220,24,garantia,"La suela de una de mis botas Aneto empieza a despegarse. No las he secado con calor, siempre al aire. ¿Me ayudan con la garantía?"
+sint-0219,24,garantia,Compré unas Aneto en septiembre y ahora se abre la unión de la suela izquierda. Quisiera que revisaran si corresponde reparación por garantía.
+sint-0213,19,garantia,"Mi Norte ya no carga bien, tengo q mover el cable para que conecte. ¿Lo cubre la garantía?"
+sint-0238,29,garantia,La hebilla lumbar cedió después de que la mochila se fuera al suelo en las piedras. ¿Cómo va el tema de la garantia?
+sint-0195,16,garantia,"El dispositivo no enciende, incluso después de revisar las pilas. Tengo prisa porque lo necesito para esquiar mañana; quisiera gestionar la reparación o sustitución cubierta."
+sint-0200,16,garantia,"La Alud no prende, ya lo intenté varias veces. Me urge saber si la cubre la garantía, la voy a necesitar mañana en la montaña."
+sint-0209,19,garantia,"El reloj muestra que está cargando, pero la batería no sube. ¿Puedo pedir cobertura?"
+sint-0180,11,garantia,Se me ha roto la cremallera de la tienda Cabrales 4P. La compré hace poco y quisiera gestionar la garantía.
+sint-0218,24,garantia,"Urgente, la suela de la bota izq se despega y tengo una salida pronto. Las he secado al aire; ¿qué hago para pedir cobertura?"
+sint-0234,29,garantia,"Buenas, mi Almanzor tiene la hebilla del cinturon lumbar rota por una caída. Me decís cómo pedir reparación?"
+sint-0177,11,garantia,"Urgente: se ha partido la cremallera de la Cabrales 4P, apenas la he usado. ¿Qué hago para que la revisen?"
+sint-0224,24,garantia,"Me falla una bota Aneto, se despega la suela del lado izquierdo. ¿La garantía cubre este defecto?"
+sint-0199,16,garantia,"Me ha llegado sin funcionar: la enciendo y no responde. Por favor, necesito tramitar la garantía rápido, tengo una salida mañana."
+sint-0162,3,garantia,"Hola, mi lámpara frontal Alba deja de funcionar tras unos minutos. La compré en octubre y apenas la he usado. Necesito saber cómo tramitar la reparación."
+sint-0203,19,garantia,"Hola, el GPS Norte dejó de cargar. ¿Pueden repararlo en garantía?"
+sint-0165,3,garantia,"El frontal no aguanta encendido, se apaga sin tocar nada. Quisiera pedir cobertura de garantía."
+sint-0188,11,garantia,"Tras solo dos montajes, se rompió el cierre de mi tienda Cabrales 4P. Solicito que revisen el defecto y me indiquen si corresponde repararla bajo garantía."
+sint-0237,29,garantia,Se me ha roto la pieza que cierra el cinturón de la mochila al caer sobre unas rocas. Quiero consultar la cobertura de reparación.
+sint-0231,29,garantia,"Urgente, tengo una ruta mañana y se acaba de quebrar la hebilla lumbar de mi Almanzor tras una caída. ¿Hay solución por garantía?"
+sint-0181,11,garantia,"La cremallera no aguanta cerrada y se ha descosido en la Cabrales 4P. Necesito una solución por garantía, por favor."
+sint-0172,3,garantia,"Buenas, la Alba se me apaga al poco rato. La compré en octubre y solo salió conmigo 3 veces, ¿me la pueden arreglar?"
+sint-0207,19,garantia,"Buenas, el reloj ha dejado de cargar y apenas lo uso. ¿Podrían revisar si entra en garantía?"
+sint-0217,24,garantia,"Buenas, las Botas Aneto compradas en septiembre están fallando: se separa la suela izquierda. ¿Pueden repararlas en garantía?"
+sint-0221,24,garantia,"Hola! Tengo un problema con las botas Aneto: se despega la suela del pie izquierdo. Las compré en septiembre, como puedo gestionar la garantia?"
+sint-0212,19,garantia,El puerto de carga parece fallar; el cable funciona con otros aparatos. ¿Podrían reparar el reloj bajo garantía?
+sint-0198,16,garantia,No arranca la radiobaliza que me llegó. ¿La pueden revisar o reemplazar por garantía? Salgo a esquiar fuera de pista mañana.
+sint-0164,3,garantia,"Buenas, la Alba falla y se corta la luz a los cinco min. La he usado muy poco. ¿Entra en garantía?"
+sint-0170,3,garantia,Necesito resolverlo pronto: mi frontal deja de alumbrar a los pocos minutos y casi no lo he usado. ¿Puedo solicitar reparación?
+sint-0225,24,garantia,"Hola, desde hace poco noto que la suela de la bota izquierda se está despegando. Las Botas Aneto son de septiembre; agradecería indicaciones para solicitar revisión en garantía."
+sint-0179,11,garantia,"Buenas, el cierre de la Cabrales 4P se rompió al montarla otra vez. ¿Pueden repararlo en garantía?"
+sint-0211,19,garantia,"Hola! Mi reloj GPS no carga desde ayer. Decidme rápido si puedo tramitar la garantía, plis."
+sint-0229,29,garantia,"La hebilla lumbar de la Almanzor no aguanta, se rompió con una caída tonta. Necesito saber cómo tramitar la reparación."
+sint-0216,24,garantia,"Se me está levantando la suela de una bota Aneto, la del pie izq. Las he cuidado bien. Necesito saber cómo tramitar la garantía."
+sint-0230,29,garantia,"Hola, la mochila se golpeó contra unas rocas y ahora la hebilla del cinturón está rota. ¿Me la podéis arreglar en garantía?"
+sint-0228,29,garantia,Se me partió la hebilla del cinturón de la mochila Almanzor al caer por unas piedras. ¿Lo cubre la garantía?
+sint-0189,16,garantia,"La radiobaliza Alud está muerta, no prende. La necesito para mañana, ¿me la cubre la garantía?"
+sint-0214,19,garantia,Quisiera solicitar una revisión del reloj GPS: dejó de cargar y necesito saber si corresponde una reparación cubierta.
+sint-0173,3,garantia,No funciona bien el frontal: se apaga sin aviso. ¿Cómo solicito que lo reparen con la garantía?
+sint-0187,11,garantia,"Oye, fallo en la cremallera de la tienda Cabrales 4P, se rompió enseguida. Necesito tirar de garantía."
+sint-0226,24,garantia,"La bota izq se abre por la suela, son unas Aneto de septiembre. Las he secado al aire siempre. Me dicen cómo va lo de la garantia?"
+sint-0227,24,garantia,"Buenas, veo que se está despegando la suela izquierda de mis botas Aneto. No las he secado de otra forma que al aire y quisiera saber cómo pedir cobertura o reparación."
+sint-0185,11,garantia,La tienda Cabrales 4P quedó inutilizable porque se rompió el cierre. Ocurrió al montarla por segunda vez; agradecería que me indicaran cómo proceder con la garantía.
+sint-0169,3,garantia,"El frontal Alba se apaga de repente. ¿Pueden revisarlo por garantía, por favor?"
+sint-0196,16,garantia,"La baliza no funciona nada, la recibí así. Necesito solución urgente por garantía, salgo mañana."
+sint-0176,11,garantia,"Hola, la tienda Cabrales 4P falló al segundo montaje: se rompió el cierre. Necesito saber cómo tramitar la reparación."
+sint-0197,16,garantia,"Hola! la radiobaliza Alud está averiada, no enciende para nada. Me pueden ayudar con la garantía hoy? mañana la necesito."
+sint-0186,11,garantia,La cremallera de la Cabrales 4P se separa y no vuelve a cerrar. ¿Pueden gestionar una reparación?
+sint-0190,16,garantia,"Urgente: el aparato Alud no enciende. Salgo a la montaña mañana, necesito que me indiquen cómo tramitar la garantía hoy."
+sint-0175,11,garantia,La cremallera de mi tienda Cabrales 4P se atasca y ya no cierra. ¿Me la cubre la garantía?
+sint-0182,11,garantia,Hola! la Cabrales 4P apenas tiene uso y ya se rompió la cremallera. Como pido la reparación?
+sint-0202,19,garantia,"El reloj GPS no carga, ¿me lo cubre la garantía?"
+sint-0295,22,producto,Las Aneto son impermeables o solo resistentes al agua?
+sint-0314,26,producto,"Buenas, hacemos pedidos para clubs? Queremos polos... perdón, forros polares, con el logo y buen precio."
+sint-0291,22,producto,Qué tal son las Teide para caminar por senderos con piedra suelta?
+sint-0248,4,producto,Las Teide se pueden usar con crampones automáticos? No entiendo mucho del tema.
+sint-0261,8,producto,¿Una mochila de 40 litros alcanza para dormir en refugios durante una semana?
+sint-0303,22,producto,Las Teide son muy calurosas en verano?
+sint-0286,17,producto,Voy con prisa: ¿la linterna frontal tiene modo de luz roja?
+sint-0300,22,producto,Me urje saber si las botas Teide funcionan bien en nieve poco profunda.
+sint-0299,22,producto,La talla de las Aneto suele ser normal o conviene pedir una mas?
+sint-0262,8,producto,"Busco algo que no pese mucho para una ruta larga, ¿qué modelos tenéis?"
+sint-0293,22,producto,Las botas Teide vienen en talla 38?
+sint-0279,17,producto,Quería consultar si la tienda de campaña incluye las piquetas o hay que comprarlas aparte.
+sint-0278,17,producto,¿Tenéis el pantalón de trekking en una versión más corta de pierna?
+sint-0287,17,producto,¿El forro polar Gredos está disponible en otros colores?
+sint-0246,4,producto,¿Son rígidas las Teide para crampones? Me urge decidir hoy.
+sint-0273,17,producto,¿La chaqueta impermeable aguanta lluvia fuerte?
+sint-0277,17,producto,"ola, ¿esta cantimplora vale para bebidas calientes?"
+sint-0294,22,producto,"Busco unas botas para rutas largas, ¿las Aneto son cómodas para muchas horas?"
+sint-0297,22,producto,"¿Cuál de los dos modelos recomendarían para empezar a hacer trekking, Aneto o Teide?"
+sint-0284,17,producto,"buenas, el bastón se puede ajustar a distintas alturas?"
+sint-0272,8,producto,¿Las mochilas de trekking tienen cinturón ajustable? Quiero saber si se adaptan bien para llevar bastante carga.
+sint-0296,22,producto,"Hola! Que diferencia tienen las Teide respecto a las Aneto, aparte del precio?"
+sint-0307,26,producto,"Me interesa pedir forros polares personalizados, ¿a partir de cuántos aplicáis precio de grupo?"
+sint-0251,4,producto,"Necesito saber rápido si las Teide aceptan crampones semiautomáticos, gracias."
+sint-0280,17,producto,¿Los guantes son compatibles con pantallas táctiles?
+sint-0285,17,producto,¿La camiseta térmica pica o es suave para llevarla directamente sobre la piel?
+sint-0288,17,producto,"Hola! Para una salida de invierno, ¿qué rango de temperatura soporta este saco? No encuentro ese dato en la ficha."
+sint-0260,8,producto,"Buenas, q mochila recomendáis para una semana caminando por montaña?"
+sint-0304,22,producto,No encuentro la info de tallas: ¿las Aneto quedan estrechas en la puntera?
+sint-0247,4,producto,Voy a un curso en febrero y necesito unas botas compatibles con crampones. ¿Las Teide me valen?
+sint-0302,22,producto,"Hola, estoy comparando las botas Aneto y Teide para una ruta de varios días. Me interesa saber cuál transpira mejor y si ambas tienen membrana impermeable."
+sint-0265,8,producto,"Estoy preparando una ruta de refugio en refugio y no sé qué mochila elegir. Llevaré ropa, comida y saco ligero; ¿alguna recomendación?"
+sint-0290,22,producto,Las Aneto sirven para nieve? Estoy mirando modelos y voy con prisa.
+sint-0269,8,producto,¿Qué diferencia hay entre sus mochilas de 45 y 55 litros?
+sint-0298,22,producto,Las Teide tienen la suela muy rígida? Las quiero para caminatas no muy técnicas.
+sint-0283,17,producto,¿Qué talla recomiendan para las polainas? Voy con botas altas.
+sint-0301,22,producto,¿Las Aneto son adecuadas para llevar crampones ligeros?
+sint-0254,4,producto,¿Se pueden poner crampones a las Teide o no son compatibles?
+sint-0264,8,producto,¿Las mochilas de trekking que vendéis tienen funda para la lluvia?
+sint-0244,4,producto,Quiero apuntarme a alpinismo y estoy mirando las botas Teide. ¿Qué tipo de crampón les va bien?
+sint-0276,17,producto,Me urge saber si el saco de dormir sirve para temperaturas bajo cero.
+sint-0310,26,producto,Somos un grupo de montaña y buscamos ropa polar para todos. ¿Tenéis tarifa para compras al por mayor?
+sint-0292,22,producto,"Buenas, no me aclaro con las botas Aneto y Teide. ¿Cuál pesa menos y cuál agarra mejor en terreno mojado?"
+sint-0270,8,producto,"Busco una mochila resistente y sencilla para rutas de varios días, sin demasiados bolsillos."
+sint-0267,8,producto,¿Tenéis mochilas con ajuste para espalda corta? Mido poco y las normales me quedan grandes.
+sint-0256,4,producto,"Ola, las botas Teide sirven con crampones? Tengo curso en febrero y voy justo de tiempo."
+sint-0289,22,producto,¿En qué se distinguen las botas Aneto de las Teide?
+sint-0306,26,producto,"Hola, necesitamos unos 25 polares con el logo del grupo. ¿Hay descuento por cantidad?"
+sint-0253,4,producto,Las Teide valen para crampones de correas? Es para una salida en nieve.
+sint-0281,17,producto,"Necesito una mochila para llevar portátil y equipo de montaña, ¿este modelo tiene compartimento acolchado?"
+sint-0312,26,producto,"Hola, una duda: ¿se pueden personalizar los polares con el emblema del club y pedir precio reducido por volumen?"
+sint-0282,17,producto,"La chaqueta pone que es transpirable, pero ¿sirve para caminar rápido sin pasar calor?"
+sint-0258,8,producto,"Necesito una mochila para una travesía de cinco noches, ¿de cuántos litros debería ser?"
+sint-0275,17,producto,¿Las botas vienen con plantilla extraíble?
+sint-0249,4,producto,Hola! ¿Qué crampones recomendáis para las botas Teide?
+sint-0311,26,producto,¿Hay algún descuento si compramos 25 forros? Serían para un club y nos gustaría poner el logo.
+sint-0263,8,producto,"Hola! Para una travesía de varios días, ¿qué capacidad de mochila me conviene?"
+sint-0274,17,producto,"Hola, ¿qué peso tiene la mochila de 35 litros? La necesito ligera para una ruta larga."
+sint-0250,4,producto,¿Las botas Teide son apropiadas para alpinismo invernal o mejor otro modelo?
+sint-0319,26,producto,"Si pedimos 25 unidades para montaña, ¿podríais aplicar descuento y poner el logo del club en cada polar?"
+sint-0259,8,producto,Voy con prisa: ¿tenéis mochilas cómodas para ir de refugio en refugio?
+sint-0317,26,producto,"Hola! nos urge cerrar el equipamiento, ¿hay precio de grupo para los forros polares con personalización?"
+sint-0243,4,producto,Urgente: ¿puedo usar crampones con las botas Teide?
+sint-0266,8,producto,Cual es la mochila más cómoda para caminar muchas horas con carga?
+sint-0252,4,producto,"Estoy preparando un curso de montaña en febrero. ¿Las botas Teide tienen la suela adecuada para poner crampones, y qué tipo de fijación admiten?"
+sint-0242,4,producto,"Hola, las Teide son compatibles con crampones semiautomáticos o solo con los de correas?"
+sint-0271,8,producto,Alguna mochila buena para travesía larga? que no sea muy pesada pls
+sint-0255,4,producto,"Buenas, busco botas para iniciarme en alpinismo. Me interesan las Teide, pero no sé si aceptan crampones automáticos o semis. ¿Me orientan?"
+sint-0241,4,producto,¿Las botas Teide sirven con crampones? Me voy de curso en febrero y necesito saberlo ya.
+sint-0245,4,producto,"Buenas, las botas Teide sirven para hacer alpinismo? Tengo dudas con los crampones."
+sint-0268,8,producto,Me urge decidirlo hoy: ¿qué mochila sirve para una semana de montaña sin llevar demasiado peso?
+sint-0257,8,producto,¿Qué mochila ligera va bien para varios días de ruta?
+sint-0350,9,cobro,¿Por qué tengo el mismo cargo duplicado? Agradecería una respuesta rápida.
+sint-0368,14,cobro,"Necesito la factura ya, tengo que presentarla hoy y no aparece en el correo."
+sint-0398,28,cobro,"Ese cobro de la tienda no es mío, no he dado permiso para pagar nada."
+sint-0344,9,cobro,Acabo de revisar el banco y aparece repetido el importe de la compra. ¿Me confirmáis si uno de esos cargos se anulará?
+sint-0374,20,cobro,"El envío era gratuito y aun así me han cargado 4,95 € adicionales. Necesito saber el motivo cuanto antes."
+sint-0333,5,cobro,"Buenas, cancelé el pedido y el cargo sigue ahí. ¿Cuándo se hará el reintegro?"
+sint-0393,28,cobro,"Ojo, hay un cobro vuestro en mi tarjeta que no autoricé. Miradlo rápido, porfa."
+sint-0340,9,cobro,"Buenas, en los movimientos de la cuenta figura el mismo cobro repetido. ¿Podrían comprobarlo y decirme cómo corregirlo?"
+sint-0382,20,cobro,El cargo realizado no coincide con el importe de la compra. ¿Podrían decirme qué incluye ese extra?
+sint-0345,9,cobro,"Necesito ayuda con un cobro duplicado, por favor. Me corre prisa porque me ha dejado muy poco saldo."
+sint-0366,14,cobro,Quisiera obtener el recibo correspondiente al pago de mi compra.
+sint-0372,20,cobro,"En el recibo sale un total distinto al que aboné. ¿Podéis revisarlo, por favor?"
+sint-0351,9,cobro,"Hay un pago repetido en mis movimientos. No he hecho dos compras; revisadlo cuando podáis, aunque si es posible hoy mejor."
+sint-0323,5,cobro,"Necesito que me devolváis los 60,80 € cuanto antes, por favor."
+sint-0395,28,cobro,Veo una cantidad cobrada por vosotros y no tengo constancia de haber pagado nada.
+sint-0326,5,cobro,"Lo anulé y todavía no me han ingresado nada, ¿es normal?"
+sint-0370,20,cobro,"Hola, el importe de mi compra era 234,75 €, pero el banco refleja 239,70 €. ¿Me podéis aclarar la diferencia?"
+sint-0360,14,cobro,"Hola! necesito el comprobante del cobro hoy, es urgente."
+sint-0391,28,cobro,"Acabo de ver un cargo extraño de la tienda. Yo no lo he hecho, revisadlo pls."
+sint-0367,14,cobro,"No encuentro el documento del cobro, me lo reenvían por favor?"
+sint-0341,9,cobro,Urgente: tengo el pago duplicao y necesito resolverlo hoy.
+sint-0339,9,cobro,Creo q me cobrasteis dos veces 😕 ¿me miráis el cargo?
+sint-0390,28,cobro,"Buenas, me sale un cobro de vuestra web y no he realizado ningún pedido. ¿Qué ha pasado?"
+sint-0376,20,cobro,"Me sale un importe más alto en la tarjeta, faltan por justificar 4,95 €. Ayuda pls."
+sint-0361,14,cobro,¿Dónde puedo bajar la factura de la compra? No me aparece en la cuenta.
+sint-0347,9,cobro,"Me han cobrado de más, aparece la misma operación repetida. ¿Qué hago ahora?"
+sint-0364,14,cobro,Me urge el comprobante para justificar el gasto; el cargo ya aparece en mi cuenta.
+sint-0400,28,cobro,"Me han cobrado algo sin que yo haya hecho el pedido, ¿podéis mirarlo urgente?"
+sint-0334,5,cobro,Llevo esperando el abono desde que anulé la compra. ¿Podríais decirme si hay algún problema?
+sint-0332,5,cobro,Aún no veo reflejado el reembolso. ¿Se ha procesado ya?
+sint-0362,14,cobro,"Porfa, mandadme el recibo del pago cuando podáis."
+sint-0381,20,cobro,"He revisado los movimientos y hay 4,95 € extra. ¿Eso se añadió al pago por algún motivo?"
+sint-0349,9,cobro,"El banco muestra dos pagos iguales y yo solo autoricé uno. Necesito que reviséis el cobro cuanto antes, por favor."
+sint-0338,9,cobro,"Hola, veo dos cargos por la misma compra y solo hice un pago. Necesito que me aclaren qué ha pasado cuanto antes."
+sint-0396,28,cobro,"Hola! Hay un cargo q no reconozco en mi cuenta, podéis verificarlo?"
+sint-0377,20,cobro,"¿Podéis comprobar el cobro? En la cuenta figura 239,70 € y yo confirmé el pago por 234,75 €."
+sint-0399,28,cobro,Revisad por favor un pago que aparece a vuestro nombre; no lo recuerdo ni lo he autorizado.
+sint-0331,5,cobro,"Me corre prisa recuperar los 60,80 €, anulé el pedido y no aparece el abono."
+sint-0371,20,cobro,"Urgente: veo un cargo superior al total que pagué. ¿De dónde salen esos 4,95 €?"
+sint-0359,14,cobro,No me llegó la factura del pago. ¿La pueden reenviar?
+sint-0342,9,cobro,Me sale un cargo dos veces por una sola compra. No entiendo si es un error o si se va a devolver automáticamente.
+sint-0356,14,cobro,¿Podrían enviarme el justificante del cobro? Gracias.
+sint-0365,14,cobro,"Buenas, pueden enviarme la factura? la necesito para cerrar cuentas."
+sint-0343,9,cobro,"Oye, me han cargado lo mismo 2 veces. Lo podéis mirar plis?"
+sint-0335,5,cobro,"No me ha llegado la devolución del importe, ¿me podéis confirmar el plazo?"
+sint-0330,5,cobro,¿Podéis comprobar el estado del reintegro? La compra ya está cancelada y no tengo el dinero.
+sint-0346,9,cobro,Creo que se ha procesado el pago dos veces; solo confirmé la compra una vez. ¿Podéis verificarlo?
+sint-0328,5,cobro,"Cancelé la compra, pero el importe sigue sin volver a la tarjeta. ¿Qué plazo hay?"
+sint-0353,14,cobro,Me urge recibir la factura de mi compra para entregarla hoy.
+sint-0354,14,cobro,"Hola, ¿cómo descargo el recibo del pago? No lo encuentro."
+sint-0336,5,cobro,"Anulé la compra y sigo sin recuperar los 60,80 €. Por favor, revisad el cobro cuanto antes."
+sint-0337,9,cobro,"Me aparece el pago duplicado, ¿podéis revisarlo ya? Voy con prisa."
+sint-0355,14,cobro,"Necesito la factura cuanto antes, porfa."
+sint-0383,20,cobro,"Pone envío gratis, pero el banco me cobró 4,95 € más de lo que pagué. No lo entiendo."
+sint-0329,5,cobro,"Hola! aun no me llega el reembolso de la compra anulada, sabeis cuanto falta?"
+sint-0379,20,cobro,"Hola! El recibo bancario no coincide con el total pagado, ¿me indicáis a qué corresponde la diferencia?"
+sint-0373,20,cobro,"Oye, pagué 234,75 y me aparece 239,70 en la cuenta. ¿Es un error o hay algún coste extra?"
+sint-0327,5,cobro,"Por favor, confirmadme si ya tramitasteis el abono de 60,80 €. Me urge."
+sint-0325,5,cobro,"Buenas, sigo sin recibir el dinero del pedido cancelado. ¿Hay alguna novedad?"
+sint-0378,20,cobro,"Creo que me han cobrado de más. La diferencia son 4,95 €, y el porte era gratis."
+sint-0348,9,cobro,Hola! Veo doble cargo en mi cuenta por la compra. Me podéis decir cuándo se arregla? Gracias.
+sint-0358,14,cobro,"Me hace falta la factura para la contabilidad, si pueden enviarla pronto."
+sint-0321,5,cobro,"¿Cuándo me reintegráis los 60,80 €? Ya cancelé la compra y sigo esperando."
+sint-0375,20,cobro,"Buenas, no entiendo el cargo del banco: marca 239,70 €, aunque mi pago fue de 234,75 €. ¿Me lo explicáis?"
+sint-0352,9,cobro,"Me cobraron dos veces la misma compra, creo q hubo un fallo al pagar. ¿Lo podéis solucionar?"
+sint-0322,5,cobro,"Hola, anulé el pedido y no veo aún el abono. ¿Cuánto suele tardar?"
+sint-0324,5,cobro,Cancelé la compra hace unos días y el reembolso no aparece en mi cuenta. ¿Podéis revisarlo?
+sint-0380,20,cobro,"Me urge aclarar un cobro: pagué 234,75 € pero aparece un cargo de 239,70 €."
+sint-0357,14,cobro,"Buenas, pagué el pedido y no veo ningún recibo. ¿Me lo mandan?"
+sint-0363,14,cobro,"He pagado pero no recibí la factura, ¿me la pasan?"
+sint-0384,20,cobro,"Disculpad, me aparece 239,70 € como cargo y el pago que hice fue 234,75 €. ¿Podéis revisarlo ya?"
+sint-0369,20,cobro,"Me cobraron 4,95 € de más, ¿por qué? El envío ponía gratis."

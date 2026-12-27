@@ -1,0 +1,52 @@
+# Entorno y metadatos de uv
+.venv/
+
+# El .gitignore general de la casa ignora estos ficheros; aquí sí se versionan.
+!pyproject.toml
+!uv.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Cuadernos: solo se suben sin ejecutar
+.ipynb_checkpoints/
+
+# Ficheros que generan los scripts de las lecciones
+*.jsonl
+medicion_generacion.json
+sinteticos.csv
+revision_muestra.json
+muestra_variantes.jsonl
+entrenamiento.jsonl
+validacion.jsonl
+prueba.jsonl
+ficha_conjunto.md
+manifiesto.json
+informe-evaluacion.md
+# La lección 04 del módulo 05 trae una escrito a mano para poder ejecutar el informe.
+regresiones.json
+!05-evaluacion/04-informe-de-evaluacion/regresiones.json
+salida/
+registros/
+rango-*/
+adaptador/
+adaptador_sin/
+prueba/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+
+# La clave de la API nunca se sube
+.env
+
+# Datos descargados: no se suben, se bajan con datos/descargar.py.
+# Las últimas reglas vuelven a incluir las piezas que sí se versionan.
+datos/*
+!datos/descargar.py
+!datos/generados
+!datos/generados/**

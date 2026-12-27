@@ -1,0 +1,11 @@
+{
+  "version": "ajuste-v1",
+  "adaptador": "../../03-lora/04-primer-ajuste/salida/ajuste-v1",
+  "anterior": null,
+  "maximo_caracteres": 2000,
+  "minimo_aciertos": 0.8,
+  "mensajes_al_dia": 250,
+  "responsable": "Atención al cliente, Brújula",
+  "publicado": "2026-01-02",
+  "proxima_revision": "2026-02-02"
+}

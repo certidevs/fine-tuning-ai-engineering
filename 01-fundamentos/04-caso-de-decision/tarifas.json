@@ -1,0 +1,10 @@
+{
+  "fecha_verificacion": "2026-12-22",
+  "fuente": "https://developers.openai.com/api/docs/pricing",
+  "nota": "Tarifa estándar en USD por millón de tokens, contexto corto y sin caché.",
+  "modelo": {
+    "id": "gpt-6-luna",
+    "entrada_usd_por_millon": 0.1,
+    "salida_usd_por_millon": 0.5
+  }
+}
